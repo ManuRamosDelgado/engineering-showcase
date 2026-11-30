@@ -1,0 +1,43 @@
+{
+  "case_id": "supplier_demo_v1",
+  "brief": "Comprar diez equipos de oficina cumpliendo presupuesto, garantía y entrega; elegir el coste total elegible más bajo.",
+  "requirements": {
+    "units": 10,
+    "budget_cents": 790000,
+    "min_warranty_months": 24,
+    "max_delivery_days": 5
+  },
+  "offers": [
+    {
+      "id": "OF-A",
+      "supplier": "Norte Sistemas (ficticio)",
+      "unit_price_cents": 75500,
+      "shipping_cents": 12000,
+      "warranty_months": 24,
+      "delivery_days": 5,
+      "source_id": "DOC-A",
+      "note": "Garantía comercial de 24 meses y entrega en cinco días."
+    },
+    {
+      "id": "OF-B",
+      "supplier": "Delta Pro (ficticio)",
+      "unit_price_cents": 72000,
+      "shipping_cents": 20000,
+      "warranty_months": 12,
+      "delivery_days": 4,
+      "source_id": "DOC-B",
+      "note": "Precio reducido; cobertura de garantía de doce meses."
+    },
+    {
+      "id": "OF-C",
+      "supplier": "Origen Tech (ficticio)",
+      "unit_price_cents": 77000,
+      "shipping_cents": 0,
+      "warranty_months": 36,
+      "delivery_days": 3,
+      "source_id": "DOC-C",
+      "note": "Garantía extendida de treinta y seis meses, envío incluido."
+    }
+  ],
+  "disclaimer": "Datos exclusivamente inventados, sin ofertas comerciales reales ni IVA calculado."
+}
